@@ -8,7 +8,7 @@ The Glowkit Javadocs are available [here](http://www.nox2.net/glowkit).
 
 To build Glowkit, you will need:
  - Linux, macOS or a shell command line on Windows (such as Git Bash);
- - Maven 3.X;
+ - Maven 3.3.X or newer;
  - Git;
  - Java Development Kit.
 
