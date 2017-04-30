@@ -2,7 +2,7 @@ Welcome to the Glowkit wiki!
 
 Glowkit is Glowstone's fork of [Paper](https://github.com/PaperMC/Paper), which is a fork of the Spigot API. Glowkit consists of _patches_ to the API source.
 
-The Glowkit Javadocs are available [here](http://www.nox2.net/glowkit).
+The Glowkit Javadocs are available [here](https://www.glowstone.net/docs).
 
 ## Building Glowkit
 
