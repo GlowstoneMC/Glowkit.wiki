@@ -21,13 +21,7 @@ git clone https://github.com/GlowstoneMC/Glowkit.git
 Go inside of the Glowkit directory in which you cloned the source in, and using your shell terminal, execute the `glowkit` script:
 
 ```
-./glowkit p
+./glowkit j
 ```
 
-This will clone the necessary forks (Paper, Spigot, Bukkit) and will apply Glowkit's patches into the `Glowkit-Patched` directory. Once the patch script is done, you can go inside the `Glowkit-Patched` directory and build Glowkit:
-
-```
-mvn package install
-```
-
-This will create a Glowkit JAR inside the `target` directory, as well as installing Glowkit in your local Maven repository.
+This will clone the necessary forks (Paper, Spigot, Bukkit) and will apply Glowkit's patches into the `Glowkit` directory. Upon a successful patch, it will also create a Glowkit JAR inside the `Glowkit/target` directory, and install Glowkit to your local Maven repository.
