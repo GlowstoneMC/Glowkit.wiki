@@ -23,4 +23,4 @@ Go inside of the Glowkit directory in which you cloned the source in, and using 
 ./gradlew build publishToMavenLocal
 ```
 
-This will clone the necessary forks and apply Glowkit's patches into the `Glowkit` directory. Upon a successful patch, it will also install Glowkit to your local Maven repository.
+This will clone the necessary forks and apply Glowkit's patches into the `glowkit` directory. Upon a successful patch, it will also install Glowkit to your local Maven repository.
