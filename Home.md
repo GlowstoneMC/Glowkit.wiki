@@ -13,7 +13,7 @@ To build Glowkit, you will need:
 Once you're all set, open your shell terminal and clone Glowkit.
 
 ```
-git clone https://github.com/GlowstoneMC/Glowkit.git
+git clone --recursive https://github.com/GlowstoneMC/Glowkit.git
 ```
 
 Go inside of the Glowkit directory in which you cloned the source in, and using your shell terminal, run Gradle:
